@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1779546433 source:c:\users\ilyap_000\it_2026_lw_4\задание 3\main.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+	<cmath>
+	<string>
+
